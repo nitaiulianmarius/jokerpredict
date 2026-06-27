@@ -1,0 +1,16 @@
+build/
+dist/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.user
+.vs/
+.vscode/
+CMakeUserPresets.json
+compile_commands.json
+Thumbs.db
+Desktop.ini
